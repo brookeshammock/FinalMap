@@ -1,0 +1,19 @@
+var jails = {
+"type": "FeatureCollection",
+"name": "Correctional_Pts",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "objectid": 1, "name": "600 University Avenue", "shortname": "600 University Avenue", "oncampus": "Off", "housing": "Yes", "address": "600 University Ave", "telephone": "215-685-7370" }, "geometry": { "type": "Point", "coordinates": [ -75.198130209688102, 39.944010037734202 ] } },
+{ "type": "Feature", "properties": { "objectid": 2, "name": "Alternative Special Detention Central Unit", "shortname": "ASDCU\r\n", "oncampus": "On", "housing": "Yes", "address": "8101 State Rd", "telephone": "215-685-8309" }, "geometry": { "type": "Point", "coordinates": [ -75.016110263242496, 40.0302350341981 ] } },
+{ "type": "Feature", "properties": { "objectid": 3, "name": "Cannery", "shortname": "Cannery", "oncampus": "Off", "housing": "Yes\r\n", "address": "8207 Torresdale Ave", "telephone": "215-685-8551" }, "geometry": { "type": "Point", "coordinates": [ -75.020649492517194, 40.036687693172702 ] } },
+{ "type": "Feature", "properties": { "objectid": 4, "name": "Cambria Community Center", "shortname": "CCC", "oncampus": "Off", "housing": "Yes", "address": "2815 N. 17th St", "telephone": "215-685-9536" }, "geometry": { "type": "Point", "coordinates": [ -75.158367204268103, 39.996963735264998 ] } },
+{ "type": "Feature", "properties": { "objectid": 5, "name": "Curran Fromhold Correctional Facility", "shortname": "CFCF", "oncampus": "On", "housing": "Yes", "address": "7901 State Rd", "telephone": "215-685-7900" }, "geometry": { "type": "Point", "coordinates": [ -75.019605702147402, 40.029712191071802 ] } },
+{ "type": "Feature", "properties": { "objectid": 6, "name": "Detention Center", "shortname": "DC", "oncampus": "On", "housing": "Yes\r\n", "address": "8201 State Rd", "telephone": "215-685-8441" }, "geometry": { "type": "Point", "coordinates": [ -75.015560662920194, 40.033382843869603 ] } },
+{ "type": "Feature", "properties": { "objectid": 7, "name": "House of Corrections", "shortname": "HOC", "oncampus": "On", "housing": "Yes", "address": "8001 State Rd", "telephone": "215-685-8225" }, "geometry": { "type": "Point", "coordinates": [ -75.017968685319104, 40.030775400837904 ] } },
+{ "type": "Feature", "properties": { "objectid": 8, "name": "Liberty", "shortname": "Liberty", "oncampus": "Off\r\n", "housing": "Yes", "address": "1007 W. Lehigh Ave", "telephone": "215-227-1930" }, "geometry": { "type": "Point", "coordinates": [ -75.147995386843405, 39.993157354485902 ] } },
+{ "type": "Feature", "properties": { "objectid": 9, "name": "Modular Unit 3", "shortname": "MOD3", "oncampus": "On", "housing": "Yes", "address": "8101 State Rd", "telephone": "215-685-8221" }, "geometry": { "type": "Point", "coordinates": [ -75.015551999492502, 40.029299973464802 ] } },
+{ "type": "Feature", "properties": { "objectid": 10, "name": "Philadelphia Industrial Correctional Center\r\n", "shortname": "PICC", "oncampus": "On", "housing": "Yes", "address": "8303 State Rd", "telephone": "215-685-7153" }, "geometry": { "type": "Point", "coordinates": [ -75.013633151865903, 40.0346871494475 ] } },
+{ "type": "Feature", "properties": { "objectid": 11, "name": "Riverside Correctional Facility", "shortname": "RCF", "oncampus": "On", "housing": "Yes", "address": "8151 State Rd", "telephone": "215-685-6900" }, "geometry": { "type": "Point", "coordinates": [ -75.017002242409006, 40.029324925428 ] } },
+{ "type": "Feature", "properties": { "objectid": 12, "name": "Philadelphia Juvenile Justice Services Center School Program", "shortname": "PJJSCSP", "oncampus": " No\r\n", "housing": "Yes", "address": "91 N 48th St", "telephone": "215-471-2275" }, "geometry": { "type": "Point", "coordinates": [ -75.182476061459198, 40.0104717935845 ] } }
+]
+}
